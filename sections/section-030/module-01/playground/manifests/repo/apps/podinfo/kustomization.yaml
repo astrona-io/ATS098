@@ -6,4 +6,4 @@ resources:
   - ingress.yaml
 images:
   - name: ghcr.io/stefanprodan/podinfo
-    newTag: 6.17.0
+    newTag: 7.0.0
